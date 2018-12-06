@@ -30,10 +30,11 @@ This is an extenstion for CA Easytrieve Language.
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-If your application contains Easytrieve Report generator application source code and you want to view these object types and their links with other objects, then you should install this extension.
+If your application consists of Mainframe Cobol programs accessing DB2, use this extension to identify tables for which DDL's are missing.
 
 Use Cases of Extension:
-- Function Point Counting
+- 
+During the initial analysis iteration in order to help detect incomplete database code delivery. Once identified by the extension, the missing db objects are supposed to be replaced with the actual database artifacts by completing the DB code delivery and then rerunning the analysis.
 
 <a name="aipcompatibility"></a>
 # CAST AIP versions compatibility

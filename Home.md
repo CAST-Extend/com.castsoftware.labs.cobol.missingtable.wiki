@@ -1,4 +1,4 @@
-Welcome to the cobolMissingDB2Table wiki!
+Welcome to the com.castsoftware.labs.cobol.missingtable wiki!
 
 >Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST Labs Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.        
 The extension is published under GNU LGPL v3 open source license
@@ -94,7 +94,7 @@ NA
 <a name="analysis"></a>
 ## Analysis processing
 
-Analyze your delivered application source code in the CAST Management Studio using a User Defined UA Job by Selecting Easytrieve from the technology list.
+Analyze your delivered application source code in the CAST Management Studio.
 
 ## Checks to be performed upon analysis
 
@@ -105,6 +105,7 @@ Once the Extension has been used in the CAST AIP analysis/snapshot process, thi
 # What results can you expect?
 
 A report is created in CAST LISA folder with name "Missing_db2_ddl_report%Y%m%d_%H%M%S.xlsx".
+
 This will have list of Cobol Programs and the referred DB2 Tables for which DDL is not delivered.
  
 ## List of links between custom objects
@@ -127,7 +128,7 @@ none
 <a name="limitations"></a>
 # Limitations and potential enhancements
 
-- none
+Call procedures not supported.
 
 <a name="rn"></a>
 # Release Notes

@@ -26,7 +26,7 @@ The extension is published under GNU LGPL v3 open source license
 
 <a name="introduction"></a>
 # Introduction 
-This is an extenstion for CA Easytrieve Language.
+This is an extension for finding DB2 tables used in the Cobol programs for which DDL is missing.
 
 <a name="situation"></a>
 # In what situation should you install this extension?

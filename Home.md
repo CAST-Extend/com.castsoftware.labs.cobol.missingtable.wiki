@@ -42,7 +42,7 @@ During the initial analysis iteration in order to help detect incomplete databas
 This extension is compatible with all AIP versions from 8.3.0, and will be also in future versions.
 It relies on UA.    
 Furthermore, it has been tested with:    
-- CAST AIP 8.3.6  
+- CAST AIP 8.3.9  
 
 <a name="supporteddbms"></a>
 # Supported DBMS servers

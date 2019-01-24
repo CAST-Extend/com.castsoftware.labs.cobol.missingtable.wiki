@@ -107,6 +107,7 @@ End application run:
 
 A report is created in CAST LISA folder with name "Missing_db2_ddl_report%Y%m%d_%H%M%S.xlsx".
 
+![SampleReport](https://github.com/CAST-Extend/com.castsoftware.labs.cobol.missingtable/blob/master/Report_Sample.png)
 
 This will have list of Cobol Programs and the referred DB2 Tables for which DDL is not delivered.
 

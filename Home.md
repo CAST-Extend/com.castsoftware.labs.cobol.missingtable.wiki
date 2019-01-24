@@ -36,6 +36,9 @@ Use Cases of Extension:
 - 
 During the initial analysis iteration in order to help detect incomplete database code delivery. Once identified by the extension, the missing db objects are supposed to be replaced with the actual database artifacts by completing the DB code delivery and then rerunning the analysis.
 
+1)	It increases the quality of the analysis and reduce the risk the analysis is incomplete.
+2)	It is harmless (in this v1.0.0) : KB is untouched
+
 <a name="aipcompatibility"></a>
 # CAST AIP versions compatibility
 

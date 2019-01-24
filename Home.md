@@ -102,9 +102,10 @@ Once the Extension has been used in the CAST AIP analysis/snapshot process, thi
 
 <a name="expect"></a>
 # What results can you expect?
+End application run:
+![ENDAPP](https://github.com/CAST-Extend/com.castsoftware.uc.checkanalysiscompleteness/blob/master/report.png)
 
 A report is created in CAST LISA folder with name "Missing_db2_ddl_report%Y%m%d_%H%M%S.xlsx".
-![ENDAPP](https://github.com/CAST-Extend/com.castsoftware.uc.checkanalysiscompleteness/blob/master/report.png)
 
 
 This will have list of Cobol Programs and the referred DB2 Tables for which DDL is not delivered.

@@ -152,4 +152,5 @@ Call procedures not supported.
 ## Version 1.0.1 Release Notes
 * Fixed an issue while parsing the sql.
 
-
+## Version 1.0.2 Release Notes
+* Fixed an issue while parsing the sql

@@ -27,6 +27,9 @@ The extension is published under GNU LGPL v3 open source license
 <a name="introduction"></a>
 # Introduction 
 This is an extension for finding DB2 tables used in the Cobol programs for which DDL is missing.
+This extension generates report and also Unknown DB Objects in KB.
+
+This extension has dependency to JEE Missing Table extension.
 
 <a name="situation"></a>
 # In what situation should you install this extension?
@@ -121,8 +124,11 @@ Report consists of following columns:
 2. Table Name
 3. Operation(SELECT/DELETE/UPDATE/INSERT)
 
+##  List of custom objects
+Unknown Table Object
+
 ## List of links between custom objects
-none
+Unknown Table Object and useSelect/useDelete/useInsert/useUpdate/callLink.
 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten

@@ -157,3 +157,6 @@ Call procedures not supported.
 
 ## Version 1.0.3 Release Notes
 * adapted to make it compatible with any flavor of cobol.
+
+## Version 1.0.4 Release Notes
+Create Custom Unknown DB object for Missing Table. set depedency with JEE Missing Table extension since it already contains Metamodel for Unknown Database object.

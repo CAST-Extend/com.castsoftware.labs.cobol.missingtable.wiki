@@ -107,7 +107,7 @@ Once the Extension has been used in the CAST AIP analysis/snapshot process, thi
 
 
 <a name="expect"></a>
-# What results can you expect?
+## What results can you expect?
 End application run:
 ![ENDAPP](https://github.com/CAST-Extend/com.castsoftware.uc.checkanalysiscompleteness/blob/master/report.png)
 

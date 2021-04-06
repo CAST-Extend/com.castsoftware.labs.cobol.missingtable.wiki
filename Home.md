@@ -124,7 +124,7 @@ Report consists of following columns:
 2. Table Name
 3. Operation(SELECT/DELETE/UPDATE/INSERT)
 
-##  List of custom objects
+## List of custom objects
 Unknown Table Object
 
 ## List of links between custom objects

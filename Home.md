@@ -179,3 +179,7 @@ Call procedures not supported.
 
 ## Version 1.0.4 Release Notes
 Create Custom Unknown DB object for Missing Table. set depedency with JEE Missing Table extension since it already contains Metamodel for Unknown Database object.
+
+
+## Version 1.0.5 Release Notes
+Removed usage of is_table() method since it was buggy using in SDK for Unknown DB objects.

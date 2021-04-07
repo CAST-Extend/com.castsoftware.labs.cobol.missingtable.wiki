@@ -124,10 +124,24 @@ Report consists of following columns:
 3. Operation(SELECT/DELETE/UPDATE/INSERT)
 
 ## List of custom objects
-Unknown Table Object
+| ID          | Custom object type    | 
+| ------------|----------------------|
+|2014000|UnknownTable|Missing Table|
+|2014001|UnknownColumn|Missing Column|
+|2014002|UnknownProcedure|Missing Procedure|
 
 ## List of links between custom objects
-Unknown Table Object and useSelect/useDelete/useInsert/useUpdate/callLink.
+| link type| Caller type     | Callee type     | Detection pattern (as of v1.1.0)    | 
+| ----------------|:----------------|:----------------|:----------------------------------------------------------------|
+|useSelectLink  |Cobol Program/Section/Paragraph|	Missing Table|	
+|useInsertLink  |Cobol Program/Section/Paragraph|	Missing Table|	
+|useUpdateLink  |Cobol Program/Section/Paragraph|	Missing Table|	
+|useDeleteLink  |Cobol Program/Section/Paragraph|	Missing Table|	
+|callLink	|Cobol Program/Section/Paragraph|	Missing Table|		
+|useLink        |Cobol Program/Section/Paragraph|	Missing Table|	
+
+
+
 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten

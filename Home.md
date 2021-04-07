@@ -40,14 +40,13 @@ Use Cases of Extension:
 During the initial analysis iteration in order to help detect incomplete database code delivery. Once identified by the extension, the missing db objects are supposed to be replaced with the actual database artifacts by completing the DB code delivery and then rerunning the analysis.
 
 1)	It increases the quality of the analysis and reduce the risk the analysis is incomplete.
-2)	It is harmless (in this v1.0.0) : KB is untouched
 
 <a name="aipcompatibility"></a>
 # CAST AIP versions compatibility
 
 This extension is compatible with all AIP versions from 8.3.0, and will be also in future versions.
 It has been tested with:    
-- CAST AIP 8.3.9  
+- CAST AIP 8.3.32  
 
 <a name="supporteddbms"></a>
 # Supported DBMS servers
@@ -132,7 +131,7 @@ Unknown Table Object and useSelect/useDelete/useInsert/useUpdate/callLink.
 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
-none
+![LinktoUnknownDBObject](https://github.com/CAST-Extend/com.castsoftware.labs.cobol.missingtable/blob/master/Cobol_To_UnknownDB_Object.JPG)
 
 <a name="rules"></a>
 ## List of quality rules

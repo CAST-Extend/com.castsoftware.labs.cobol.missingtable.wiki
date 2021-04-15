@@ -185,3 +185,5 @@ Create Custom Unknown DB object for Missing Table. set depedency with JEE Missin
 Removed usage of is_table() method since it was buggy using in SDK for Unknown DB objects.
 ## Version 1.0.6 Release Notes
 deleted few logging statements
+## Version 1.0.7 Release Notes
+Fixed issue with creating custom object

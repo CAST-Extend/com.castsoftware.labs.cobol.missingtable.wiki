@@ -187,3 +187,5 @@ Removed usage of is_table() method since it was buggy using in SDK for Unknown D
 deleted few logging statements
 ## Version 1.0.7 Release Notes
 Fixed issue with creating custom object
+## Version 1.0.8 Release Notes
+Fixed bookmark issue

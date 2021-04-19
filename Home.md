@@ -189,3 +189,5 @@ deleted few logging statements
 Fixed issue with creating custom object
 ## Version 1.0.8 Release Notes
 Fixed bookmark issue
+## Version 1.0.9 Release Notes
+Fixed bug

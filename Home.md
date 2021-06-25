@@ -193,3 +193,5 @@ Fixed issue with creating custom object
 Fixed bookmark issue
 ## Version 1.0.9 Release Notes
 Fixed bug
+## Version 1.0.10 Release Notes
+Fixed bug

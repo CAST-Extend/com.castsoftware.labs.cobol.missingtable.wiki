@@ -195,3 +195,5 @@ Fixed bookmark issue
 Fixed bug
 ## Version 1.0.10 Release Notes
 Fixed bug
+## Version 1.0.11 Release Notes
+Fixed nuspec

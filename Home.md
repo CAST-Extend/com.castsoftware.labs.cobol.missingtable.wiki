@@ -131,6 +131,7 @@ Report consists of following columns:
 |2014000|UnknownTable|Missing Table|
 |2014001|UnknownColumn|Missing Column|
 |2014002|UnknownProcedure|Missing Procedure|
+|2014003|UnknownFunction|Missing Function|
 
 ## List of links between custom objects
 | link type| Caller type     | Callee type     | Detection pattern (as of v1.1.0)    | 
@@ -197,3 +198,5 @@ Fixed bug
 Fixed bug
 ## Version 1.0.11 Release Notes
 Fixed nuspec
+## Version 1.0.12 Release Notes
+calls to function and procedures are supported

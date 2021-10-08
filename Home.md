@@ -162,8 +162,7 @@ none
 
 <a name="limitations"></a>
 # Limitations and potential enhancements
-
-Call procedures not supported.
+None
 
 <a name="rn"></a>
 # Release Notes

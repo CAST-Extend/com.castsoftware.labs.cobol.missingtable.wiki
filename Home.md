@@ -200,3 +200,5 @@ Fixed bug
 Fixed nuspec
 ## Version 1.0.12 Release Notes
 calls to function and procedures are supported
+## Version 1.0.13 Release Notes
+Unknown object linked to cobol project.

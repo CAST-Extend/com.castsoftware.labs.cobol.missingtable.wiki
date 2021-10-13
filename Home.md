@@ -201,3 +201,5 @@ Fixed nuspec
 calls to function and procedures are supported
 ## Version 1.0.13 Release Notes
 Unknown db object linked to cobol project.
+## Version 1.0.14 Release Notes
+Fixed missing link issue

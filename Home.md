@@ -203,3 +203,5 @@ calls to function and procedures are supported
 Unknown db object linked to cobol project.
 ## Version 1.0.14 Release Notes
 Fixed missing link issue
+## Version 1.0.15 Release Notes
+Fixed bug

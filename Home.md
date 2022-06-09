@@ -112,13 +112,13 @@ Once the Extension has been used in the CAST AIP analysis/snapshot process, thi
 End application run:
 ![ENDAPP](https://github.com/CAST-Extend/com.castsoftware.uc.checkanalysiscompleteness/blob/master/report.png)
 
-A report is created in CAST LISA folder with name "Missing_Tables_DOTNET%Y%m%d_%H%M%S.csv".
 
-![SampleReport](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.cobol.missingtable/master/Report_Sample.png)
-
-This will have list of CS files and the referred Tables for which DDL is not delivered.
 
 After analysis, "Missing_sql_ddl_report%Y%m%d_%H%M%S.csv" file will available in execute tab in CMS.
+![SampleReport](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.cobol.missingtable/master/Report_Sample.png)
+
+
+This will have list of CS files and the referred Tables for which DDL is not delivered.
 
 Report consists of following columns:
 1. Cobol Source file Name

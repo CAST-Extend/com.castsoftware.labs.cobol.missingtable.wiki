@@ -1,4 +1,4 @@
-Welcome to the com.castsoftware.labs.dotnet.missingtable wiki!
+Welcome to the com.castsoftware.labs.cobol.missingtable wiki!
 
 >Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST Labs Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.        
 The extension is published under GNU LGPL v3 open source license
@@ -26,14 +26,14 @@ The extension is published under GNU LGPL v3 open source license
 
 <a name="introduction"></a>
 # Introduction 
-This is an extension for finding ables used in the .NET Application for which DDL is missing.
+This is an extension for finding ables used in the Cobol Application for which DDL is missing.
 This extension generates report and also Unknown DB Objects in KB.
 
 This extension has dependency to JEE Missing Table extension.
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-If your application is .NET application accessing DB, use this extension to identify tables for which DDL's are missing.
+If your application is Cobol application accessing DB, use this extension to identify tables for which DDL's are missing.
 
 Use Cases of Extension:
 - 
@@ -46,7 +46,7 @@ During the initial analysis iteration in order to help detect incomplete databas
 
 This extension is compatible with all AIP versions from 8.3.0, and will be also in future versions.
 It has been tested with:    
-- CAST AIP 8.3.32  
+- CAST AIP 8.3.44 
 
 <a name="supporteddbms"></a>
 # Supported DBMS servers
@@ -114,14 +114,14 @@ End application run:
 
 A report is created in CAST LISA folder with name "Missing_Tables_DOTNET%Y%m%d_%H%M%S.csv".
 
-![SampleReport](https://github.com/CAST-Extend/com.castsoftware.labs.cobol.missingtable/blob/master/Report_Sample.png)
+![SampleReport](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.cobol.missingtable/master/Report_Sample.png)
 
 This will have list of CS files and the referred Tables for which DDL is not delivered.
 
-After analysis, "Missing_Tables_DOTNET%Y%m%d_%H%M%S.csv" file will available in execute tab in CMS.
+After analysis, "Missing_sql_ddl_report%Y%m%d_%H%M%S.csv" file will available in execute tab in CMS.
 
 Report consists of following columns:
-1. .NET Source file Name
+1. Cobol Source file Name
 2. Table Name
 3. Operation(SELECT/DELETE/UPDATE/INSERT)
 
@@ -136,12 +136,12 @@ Report consists of following columns:
 ## List of links between custom objects
 | link type| Caller type     | Callee type     | Detection pattern (as of v1.1.0)    | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
-|useSelectLink  |DOTNET Method|	Missing Table|	
-|useInsertLink  |DOTNET Method|	Missing Table|	
-|useUpdateLink  |DOTNET Method|	Missing Table|	
-|useDeleteLink  |DOTNET Method|	Missing Table|	
-|callLink	|DOTNET Method|	Missing Table|		
-|useLink        |DOTNET Method|	Missing Table|	
+|useSelectLink  |Cobol Object|	Missing Table|	
+|useInsertLink  |Cobol Object|	Missing Table|	
+|useUpdateLink  |Cobol Object|	Missing Table|	
+|useDeleteLink  |Cobol Object|	Missing Table|	
+|callLink		|Cobol Object|	Missing Table|		
+|useLink        |Cobol Object|	Missing Table|	
 
 
 
@@ -162,63 +162,13 @@ none
 
 <a name="limitations"></a>
 # Limitations and potential enhancements
-Following frameworks are supported.
-
-System.Data.SqlClient.SqlCommand.ExecuteScalar
-System.Data.SqlClient.SqlCommand.+ctor(System.String)
-System.Data.SqlClient.SqlCommand.+ctor(System.String,System.Data.SqlClient.SqlConnection)
-System.Data.SqlClient.SqlCommand.+ctor(System.String,System.Data.SqlClient.SqlConnection,System.Data.SqlClient.SqlTransaction)
-System.Data.SqlClient.SqlCommand.BeginExecuteNonQuery()
-System.Data.SqlClient.SqlCommand.BeginExecuteNonQuery(System.AsyncCallback,System.Object)
-System.Data.SqlClient.SqlCommand.BeginExecuteReader()
-System.Data.SqlClient.SqlCommand.BeginExecuteReader(System.AsyncCallback,System.Object)
-System.Data.SqlClient.SqlCommand.BeginExecuteReader(System.AsyncCallback,System.Object,System.Data.CommandBehavior)
-System.Data.SqlClient.SqlCommand.BeginExecuteReader(System.Data.CommandBehavior)
-System.Data.SqlClient.SqlCommand.BeginExecuteXmlReader()
-System.Data.SqlClient.SqlCommand.BeginExecuteXmlReader(System.AsyncCallback,System.Object)
-System.Data.SqlClient.SqlCommand.ExecuteDbDataReader(System.Data.CommandBehavior)
-System.Data.SqlClient.SqlCommand.ExecuteDbDataReaderAsync(System.Data.CommandBehavior,System.Threading.CancellationToken)
-System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
-System.Data.SqlClient.SqlCommand.ExecuteNonQueryAsync()
-System.Data.SqlClient.SqlCommand.ExecuteNonQueryAsync(System.Threading.CancellationToken)
-System.Data.SqlClient.SqlCommand.ExecuteReader()
-System.Data.Common DbCommand.ExecuteReader()
-System.Data.OleDb.OleDbCommand.ExecuteReader()
-IBM.Data.DB2.DB2Command.ExecuteReader
-IBM.Data.DB2.DB2Command.ExecuteScalar
-IBM.Data.DB2.DB2Command.ExecuteNonQuery
-IBM.Data.DB2.DB2Command.ExecuteScalar
-System.Data.SqlClient.SqlCommand.ExecuteReader(System.Data.CommandBehavior)
-System.Data.SqlClient.SqlCommand.ExecuteReaderAsync()
-System.Data.SqlClient.SqlCommand.ExecuteReaderAsync(System.Threading.CancellationToken)
-System.Data.SqlClient.SqlCommand.ExecuteReaderAsync(System.Data.CommandBehavior)
-System.Data.SqlClient.SqlCommand.ExecuteReaderAsync(System.Data.CommandBehavior,System.Threading.CancellationToken)
-System.Data.SqlClient.SqlCommand.ExecuteScalar()
-System.Data.SqlClient.SqlCommand.ExecuteScalarAsync()
-System.Data.SqlClient.SqlCommand.ExecuteScalarAsync(System.Threading.CancellationToken)
-System.Data.SqlClient.SqlCommand.ExecuteXmlReader()
-System.Data.SqlClient.SqlCommand.ExecuteXmlReaderAsync()
-System.Data.SqlClient.SqlCommand.ExecuteXmlReaderAsync(System.Threading.CancellationToken)
-System.Data.SqlClient.SqlDataAdapter.Fill(System.Int32,System.Int32,System.Data.DataTable[])
-System.Data.SqlClient.SqlDataAdapter.Fill(System.Data.DataSet)
-System.Data.SqlClient.SqlDataAdapter.Fill(System.Data.DataSet,System.Int32,System.Int32,System.String)
-System.Data.SqlClient.SqlDataAdapter.Fill(System.Data.DataSet,System.String)
-System.Data.SqlClient.SqlDataAdapter.Fill(System.Data.DataTable)
-System.Data.SqlClient.SqlDataAdapter.FillSchema(System.Data.DataSet,System.Data.SchemaType)
-System.Data.SqlClient.SqlDataAdapter.FillSchema(System.Data.DataSet,System.Data.SchemaType,System.String)
-System.Data.SqlClient.SqlDataAdapter.FillSchema(System.Data.DataTable,System.Data.SchemaType)
-System.Data.SqlClient.SqlDataAdapter.set_DeleteCommand(System.Data.Common.DbCommand)
-System.Data.SqlClient.SqlDataAdapter.set_DeleteCommand(System.Data.IDbCommand)
-System.Data.SqlClient.SqlDataAdapter.set_DeleteCommand(System.Data.SqlClient.SqlCommand)
-System.Data.SqlClient.SqlDataAdapter.set_InsertCommand(System.Data.Common.DbCommand)
-System.Data.SqlClient.SqlDataAdapter.set_InsertCommand(System.Data.IDbCommand)
-System.Data.SqlClient.SqlDataAdapter.set_InsertCommand(System.Data.SqlClient.SqlCommand)
-System.Data.SqlClient.SqlDataAdapter.set_UpdateCommand(System.Data.Common.DbCommand)
-System.Data.SqlClient.SqlDataAdapter.set_UpdateCommand(System.Data.IDbCommand)
-System.Data.SqlClient.SqlDataAdapter.set_UpdateCommand(System.Data.SqlClient.SqlCommand)
+None
 
 <a name="rn"></a>
 # Release Notes
 
 ## Version 1.0.0 Release Notes
 * Initial version created by Cast labs Community.
+
+## Version 1.0.16 Release Notes
+* Fixed a bug
